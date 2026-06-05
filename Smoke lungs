@@ -1,0 +1,21 @@
+<div style="
+    position:absolute;
+    top:20px;
+    left:20px;
+    color:white;
+    font-family:Arial;
+">
+    <label>
+        Smoke Amount:
+        <span id="smokeValue">50</span>%
+    </label>
+    <br>
+    <input
+        type="range"
+        id="smokeSlider"
+        min="0"
+        max="100"
+        value="50"
+        style="width:200px;"
+    >
+</div>
